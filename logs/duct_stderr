@@ -1,0 +1,1262 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:35:05,585 [    INFO] Validating 289 files
+2026-12-26 13:35:19,524 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:20,164 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:20,219 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:20,231 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:20,400 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:20,799 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:35:20,841 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29 29
+ 29 29 29 29 29 29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29 29 29 ... 29 29 29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26 26 26 ... 26 26 26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:22,060 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27 27 27 ... 27 27 27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:27,143 [    INFO] [1/289] sub-BAYLORNL33Z/sub-BAYLORNL33Z_ses-20200203_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:35:27,835 [    INFO] [2/289] sub-BAYLORNL33Z/sub-BAYLORNL33Z_ses-20200210_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:35:29,127 [    INFO] [3/289] sub-BAYLORNL33Z/sub-BAYLORNL33Z_ses-20200131_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:35:29,227 [    INFO] [4/289] sub-BAYLORNL33Z/sub-BAYLORNL33Z_ses-20200209_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:35:31,327 [    INFO] [5/289] sub-BAYLORNL33Z/sub-BAYLORNL33Z_ses-20200202_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:35:31,358 [    INFO] [6/289] sub-BAYLORNL33Z/sub-BAYLORNL33Z_ses-20200206_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:33,317 [    INFO] [7/289] sub-BAYLORNL33Z/sub-BAYLORNL33Z_ses-20200204_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [50 50 50 ... 50 50 50] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:37,725 [    INFO] [8/289] sub-BAYLORNL33Z/sub-BAYLORNL33Z_ses-20200207_ecephys+ogen.nwb: 19 issues
+2026-12-26 13:35:38,565 [    INFO] [9/289] sub-BAYLORNL33Z/sub-BAYLORNL33Z_ses-20200130_ecephys+ogen.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:40,273 [    INFO] [10/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230122_obj-ggimje_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:35:40,576 [    INFO] [11/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230124_obj-b63261_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:35:41,111 [    INFO] [12/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230122_obj-2nkfca_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29 29 29 ... 29 29 29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:43,917 [    INFO] [13/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230122_obj-117cj8r_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:35:44,566 [    INFO] [14/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230121_obj-5npbi0_ecephys+ogen.nwb: 23 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:47,969 [    INFO] [15/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230121_obj-rqm6bl_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:35:49,134 [    INFO] [16/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230121_obj-w2e6d1_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:50,360 [    INFO] [17/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230124_obj-nm28xf_ecephys+ogen.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [30 30 30 ... 30 30 30] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:51,855 [    INFO] [18/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230124_obj-14qdvsx_ecephys+ogen.nwb: 12 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57 57 57 ... 57 57 57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:54,549 [    INFO] [19/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230121_obj-nvj6xm_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:35:54,664 [    INFO] [20/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230122_obj-13pvzel_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:35:56,126 [    INFO] [21/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230121_obj-blmns9_ecephys+ogen.nwb: 13 issues
+2026-12-26 13:35:56,250 [    INFO] [22/289] sub-BAYLORZJP01/sub-BAYLORZJP01_obj-1ngjmxp_ecephys+ogen.nwb: 17 issues
+2026-12-26 13:35:57,349 [    INFO] [23/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230124_obj-158q8pq_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:00,099 [    INFO] [24/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230124_obj-12hie47_ecephys+ogen.nwb: 12 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:03,320 [    INFO] [25/289] sub-BAYLORZJP01/sub-BAYLORZJP01_obj-un9m5p_ecephys+ogen.nwb: 18 issues
+2026-12-26 13:36:03,444 [    INFO] [26/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230124_obj-gf6i5x_ecephys+ogen.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:05,362 [    INFO] [27/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230122_obj-dcw3c6_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:36:05,567 [    INFO] [28/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230120_obj-un9m5p_ecephys+ogen.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57 57 57 ... 57 57 57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57
+ 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57 57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:08,023 [    INFO] [29/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230120_obj-6c0uc4_ecephys+ogen.nwb: 19 issues
+2026-12-26 13:36:08,804 [    INFO] [30/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230120_obj-1zivit_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [48 48 48 ... 48 48 48] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49 49 49 ... 49 49 49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [17 17 17 ... 17 17 17] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:10,914 [    INFO] [31/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230120_obj-1ngjmxp_ecephys+ogen.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:12,114 [    INFO] [32/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230121_obj-4g7ikb_ecephys+ogen.nwb: 19 issues
+2026-12-26 13:36:12,918 [    INFO] [33/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230122_obj-25lw82_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53 53 53 ... 53 53 53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 ... 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:14,668 [    INFO] [34/289] sub-BAYLORZJP01/sub-BAYLORZJP01_ses-20230120_obj-1ki5e79_ecephys+ogen.nwb: 18 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [33 33 33 ... 33 33 33] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:20,342 [    INFO] [35/289] sub-BAYLORNL35Z/sub-BAYLORNL35Z_ses-20191122_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:36:20,429 [    INFO] [36/289] sub-BAYLORNL35Z/sub-BAYLORNL35Z_ses-20191124_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:22,476 [    INFO] [37/289] sub-BAYLORNL35Z/sub-BAYLORNL35Z_ses-20191125_ecephys+ogen.nwb: 4 issues
+2026-12-26 13:36:24,498 [    INFO] [38/289] sub-BAYLORNL35Z/sub-BAYLORNL35Z_ses-20191205_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:36:24,894 [    INFO] [39/289] sub-BAYLORNL35Z/sub-BAYLORNL35Z_ses-20191204_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:36:24,980 [    INFO] [40/289] sub-BAYLORNL35Z/sub-BAYLORNL35Z_ses-20191206_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [46 46 46 ... 46 46 46] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:26,231 [    INFO] [41/289] sub-BAYLORNL35Z/sub-BAYLORNL35Z_ses-20191123_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43 43 43 ... 43 43 43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [40 40 40 ... 40 40 40] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:36,788 [    INFO] [42/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191008_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:36:37,155 [    INFO] [43/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191002_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:36:38,128 [    INFO] [44/289] sub-BAYLORNL35Z/sub-BAYLORNL35Z_ses-20191118_ecephys+ogen.nwb: 19 issues
+2026-12-26 13:36:40,426 [    INFO] [45/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191014_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:36:40,595 [    INFO] [46/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191015_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:36:41,229 [    INFO] [47/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191010_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:36:42,697 [    INFO] [48/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191011_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [34 34 34 ... 34 34 34] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49 49
+ 49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49 49 49 ... 49 49 49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51 51 51 ... 51 51 51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:54,479 [    INFO] [49/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191004_ecephys+ogen.nwb: 13 issues
+2026-12-26 13:36:55,561 [    INFO] [50/289] sub-BAYLORZJA03/sub-BAYLORZJA03_ses-20210907_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:36:55,759 [    INFO] [51/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191013_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:36:55,985 [    INFO] [52/289] sub-BAYLORZJA03/sub-BAYLORZJA03_ses-20210910_ecephys+ogen.nwb: 13 issues
+2026-12-26 13:36:56,042 [    INFO] [53/289] sub-BAYLORZJA03/sub-BAYLORZJA03_ses-20210911_ecephys+ogen.nwb: 13 issues
+2026-12-26 13:36:57,351 [    INFO] [54/289] sub-BAYLORZJA03/sub-BAYLORZJA03_ses-20210909_ecephys+ogen.nwb: 4 issues
+2026-12-26 13:36:58,657 [    INFO] [55/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191016_ecephys+ogen.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:36:59,640 [    INFO] [56/289] sub-BAYLORNL30/sub-BAYLORNL30_ses-20191009_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23 23 23 ... 23 23 23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [9 9 9 ... 9 9 9] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [42 42 42 ... 42 42 42] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51 51 51 ... 51 51 51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:09,811 [    INFO] [57/289] sub-BAYLORZJA02/sub-BAYLORZJA02_ses-20211120_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:37:10,782 [    INFO] [58/289] sub-BAYLORZJA02/sub-BAYLORZJA02_ses-20211113_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:37:14,350 [    INFO] [59/289] sub-BAYLORZJA02/sub-BAYLORZJA02_ses-20211114_ecephys+ogen.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:14,964 [    INFO] [60/289] sub-BAYLORZJA02/sub-BAYLORZJA02_ses-20211117_ecephys+ogen.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:16,001 [    INFO] [61/289] sub-BAYLORZJA02/sub-BAYLORZJA02_ses-20211118_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:37:17,102 [    INFO] [62/289] sub-BAYLORZJA02/sub-BAYLORZJA02_ses-20211115_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:37:17,159 [    INFO] [63/289] sub-BAYLORNL47Z/sub-BAYLORNL47Z_ses-20201008_ecephys+ogen.nwb: 16 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [38 38 38 ... 38 38 38] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [7 7 7 ... 7 7 7] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:22,054 [    INFO] [64/289] sub-BAYLORNL47Z/sub-BAYLORNL47Z_ses-20201010_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51 51 51 ... 51 51 51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:26,822 [    INFO] [65/289] sub-BAYLORNL47Z/sub-BAYLORNL47Z_ses-20201009_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:37:27,734 [    INFO] [66/289] sub-BAYLORNL47Z/sub-BAYLORNL47Z_ses-20201013_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:31,217 [    INFO] [67/289] sub-BAYLORNL47Z/sub-BAYLORNL47Z_ses-20201003_ecephys+ogen.nwb: 4 issues
+2026-12-26 13:37:32,216 [    INFO] [68/289] sub-BAYLORNL23/sub-BAYLORNL23_ses-20190228_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:33,713 [    INFO] [69/289] sub-BAYLORNL47Z/sub-BAYLORNL47Z_ses-20201012_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:37:34,195 [    INFO] [70/289] sub-BAYLORNL23/sub-BAYLORNL23_ses-20190321_ecephys+ogen.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51 51 51 ... 51 51 51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:34,924 [    INFO] [71/289] sub-BAYLORNL47Z/sub-BAYLORNL47Z_ses-20201011_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [50 50 50 ... 50 50 50] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:38,866 [    INFO] [72/289] sub-BAYLORNL23/sub-BAYLORNL23_ses-20190301_ecephys+ogen.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [15 15 15 ... 15 15 15] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:40,179 [    INFO] [73/289] sub-BAYLORNL23/sub-BAYLORNL23_ses-20190319_ecephys+ogen.nwb: 12 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [50 50 50 ... 50 50 50] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [52 52 52 ... 52 52 52] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [48 48 48 ... 48 48 48] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:42,472 [    INFO] [74/289] sub-BAYLORNL23/sub-BAYLORNL23_ses-20190320_ecephys+ogen.nwb: 12 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51 51 51 ... 51 51 51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [9 9 9 ... 9 9 9] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:48,510 [    INFO] [75/289] sub-BAYLORNL23/sub-BAYLORNL23_ses-20190318_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 ... 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:37:49,068 [    INFO] [76/289] sub-BAYLORNL23/sub-BAYLORNL23_ses-20190226_ecephys+ogen.nwb: 16 issues
+2026-12-26 13:37:49,934 [    INFO] [77/289] sub-BAYLORNL23/sub-BAYLORNL23_ses-20190225_ecephys+ogen.nwb: 16 issues
+2026-12-26 13:37:50,005 [    INFO] [78/289] sub-BAYLORNL53Z/sub-BAYLORNL53Z_ses-20201107_ecephys+ogen.nwb: 4 issues
+2026-12-26 13:37:51,548 [    INFO] [79/289] sub-BAYLORNL53Z/sub-BAYLORNL53Z_ses-20201106_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:37:53,381 [    INFO] [80/289] sub-BAYLORNL53Z/sub-BAYLORNL53Z_ses-20201105_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18 18 18 ... 18 18 18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [21 21 21 ... 21 21 21] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21
+ 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21 21] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53 53 53 ... 53 53 53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:02,414 [    INFO] [81/289] sub-BAYLORNL53Z/sub-BAYLORNL53Z_ses-20201117_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:38:03,517 [    INFO] [82/289] sub-BAYLORNL53Z/sub-BAYLORNL53Z_ses-20201115_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:38:04,576 [    INFO] [83/289] sub-BAYLORZJA05/sub-BAYLORZJA05_ses-20210924_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:38:05,414 [    INFO] [84/289] sub-BAYLORZJA05/sub-BAYLORZJA05_ses-20210919_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:38:05,936 [    INFO] [85/289] sub-BAYLORZJA05/sub-BAYLORZJA05_ses-20210918_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:38:07,615 [    INFO] [86/289] sub-BAYLORZJA05/sub-BAYLORZJA05_ses-20210921_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:38:08,068 [    INFO] [87/289] sub-BAYLORZJA05/sub-BAYLORZJA05_ses-20210922_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32 32 32 ... 32 32 32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:08,759 [    INFO] [88/289] sub-BAYLORZJA05/sub-BAYLORZJA05_ses-20210923_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57 57 57 ... 57 57 57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49 49 49 ... 49 49 49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [46 46 46 ... 46 46 46] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:21,220 [    INFO] [89/289] sub-BAYLORNL39Z/sub-BAYLORNL39Z_ses-20200320_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:38:22,485 [    INFO] [90/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201116_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:38:22,544 [    INFO] [91/289] sub-BAYLORNL39Z/sub-BAYLORNL39Z_ses-20200319_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:38:22,894 [    INFO] [92/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201212_ecephys+ogen.nwb: 13 issues
+2026-12-26 13:38:25,448 [    INFO] [93/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201119_ecephys+ogen.nwb: 15 issues
+2026-12-26 13:38:25,542 [    INFO] [94/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201201_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49 49 49 ... 49 49 49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:26,810 [    INFO] [95/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201118_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:27,293 [    INFO] [96/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201125_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55
+ 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44 44 44 ... 44 44 44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:34,654 [    INFO] [97/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201202_ecephys+ogen.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:42,828 [    INFO] [98/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201129_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:38:42,947 [    INFO] [99/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201205_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:38:44,624 [    INFO] [100/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201124_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:38:47,224 [    INFO] [101/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201130_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:38:47,412 [    INFO] [102/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201214_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:38:48,060 [    INFO] [103/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201117_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44 44 44 ... 44 44 44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57 57 57 ... 57 57 57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:53,531 [    INFO] [104/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201204_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [45 45 45 ... 45 45 45] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:57,590 [    INFO] [105/289] sub-BAYLORZJA04/sub-BAYLORZJA04_ses-20210901_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:38:59,094 [    INFO] [106/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201123_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:38:59,863 [    INFO] [107/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201213_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:38:59,919 [    INFO] [108/289] sub-BAYLORZJA04/sub-BAYLORZJA04_ses-20210904_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:39:01,109 [    INFO] [109/289] sub-BAYLORZJA04/sub-BAYLORZJA04_ses-20210903_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:39:03,134 [    INFO] [110/289] sub-BAYLORZJA04/sub-BAYLORZJA04_ses-20210902_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:39:03,515 [    INFO] [111/289] sub-BAYLORNL58Z/sub-BAYLORNL58Z_ses-20201203_ecephys+ogen.nwb: 14 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [45 45 45 ... 45 45 45] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 ... 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:39:10,690 [    INFO] [112/289] sub-BAYLORZJA04/sub-BAYLORZJA04_ses-20210905_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [47 47 47 ... 47 47 47] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [46 46 46 ... 46 46 46] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:39:18,865 [    INFO] [113/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190605_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:39:19,009 [    INFO] [114/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190529_ecephys+ogen.nwb: 22 issues
+2026-12-26 13:39:21,013 [    INFO] [115/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190609_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:39:21,498 [    INFO] [116/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190610_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:39:21,804 [    INFO] [117/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190611_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:39:22,406 [    INFO] [118/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190528_ecephys+ogen.nwb: 16 issues
+2026-12-26 13:39:23,148 [    INFO] [119/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190530_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25 25 25 ... 25 25 25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [36 36 36 ... 36 36 36] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26 26 26 ... 26 26 26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51 51 51 ... 51 51 51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:39:29,348 [    INFO] [120/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190531_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:39:29,843 [    INFO] [121/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190612_ecephys+ogen.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [16 16 16 ... 16 16 16] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:39:36,598 [    INFO] [122/289] sub-BAYLORNL50Z/sub-BAYLORNL50Z_ses-20201126_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:39:37,066 [    INFO] [123/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190604_ecephys+ogen.nwb: 16 issues
+2026-12-26 13:39:37,507 [    INFO] [124/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190606_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:39:37,970 [    INFO] [125/289] sub-BAYLORNL28/sub-BAYLORNL28_ses-20190607_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:39:38,390 [    INFO] [126/289] sub-BAYLORZJA06/sub-BAYLORZJA06_ses-20211001_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:39:41,988 [    INFO] [127/289] sub-BAYLORZJA06/sub-BAYLORZJA06_ses-20211002_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [15 15 15 ... 15 15 15] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [12 12 12 ... 12 12 12] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49 49 49 ... 49 49 49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23 23 23 ... 23 23 23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:39:46,991 [    INFO] [128/289] sub-BAYLORZJA06/sub-BAYLORZJA06_ses-20211005_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:39:47,184 [    INFO] [129/289] sub-BAYLORZJA06/sub-BAYLORZJA06_ses-20210930_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [46 46 46 ... 46 46 46] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29 29 29 ... 29 29 29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:39:53,843 [    INFO] [130/289] sub-BAYLORZJA06/sub-BAYLORZJA06_ses-20211004_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:39:54,681 [    INFO] [131/289] sub-BAYLORZJA01/sub-BAYLORZJA01_ses-20210811_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:39:54,991 [    INFO] [132/289] sub-BAYLORZJA01/sub-BAYLORZJA01_ses-20210821_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:39:55,062 [    INFO] [133/289] sub-BAYLORZJA01/sub-BAYLORZJA01_ses-20210819_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:39:55,634 [    INFO] [134/289] sub-BAYLORZJA01/sub-BAYLORZJA01_ses-20210823_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:39:58,029 [    INFO] [135/289] sub-BAYLORZJA06/sub-BAYLORZJA06_ses-20211003_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:00,679 [    INFO] [136/289] sub-BAYLORZJA01/sub-BAYLORZJA01_ses-20210812_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+ 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:03,624 [    INFO] [137/289] sub-BAYLORZJA01/sub-BAYLORZJA01_ses-20210822_ecephys+ogen.nwb: 12 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [39 39 39 ... 39 39 39] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27 27 27 ... 27 27 27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [23 23 23 ... 23 23 23] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:13,675 [    INFO] [138/289] sub-BAYLORZJC01/sub-BAYLORZJC01_ses-20211208_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:40:15,060 [    INFO] [139/289] sub-BAYLORZJC01/sub-BAYLORZJC01_ses-20211206_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:40:17,441 [    INFO] [140/289] sub-BAYLORZJC01/sub-BAYLORZJC01_ses-20211205_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:40:19,188 [    INFO] [141/289] sub-BAYLORZJC01/sub-BAYLORZJC01_ses-20211207_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:40:19,427 [    INFO] [142/289] sub-BAYLORZJC05/sub-BAYLORZJC05_ses-20211128_ecephys+ogen.nwb: 4 issues
+2026-12-26 13:40:19,653 [    INFO] [143/289] sub-BAYLORZJC01/sub-BAYLORZJC01_ses-20211209_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:40:20,785 [    INFO] [144/289] sub-BAYLORZJC05/sub-BAYLORZJC05_ses-20211202_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [39 39 39 ... 39 39 39] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:23,185 [    INFO] [145/289] sub-BAYLORZJC05/sub-BAYLORZJC05_ses-20211130_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [50 50 50 ... 50 50 50] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [31 31 31 ... 31 31 31] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:30,511 [    INFO] [146/289] sub-BAYLORZJA07/sub-BAYLORZJA07_ses-20211008_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57 57 57 ... 57 57 57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:35,813 [    INFO] [147/289] sub-BAYLORZJA07/sub-BAYLORZJA07_ses-20211005_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18 18 18 ... 18 18 18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:36,963 [    INFO] [148/289] sub-BAYLORZJA07/sub-BAYLORZJA07_ses-20211009_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:40:37,601 [    INFO] [149/289] sub-BAYLORZJA07/sub-BAYLORZJA07_ses-20211006_ecephys+ogen.nwb: 15 issues
+2026-12-26 13:40:38,415 [    INFO] [150/289] sub-BAYLORZJA07/sub-BAYLORZJA07_ses-20211007_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:40:39,126 [    INFO] [151/289] sub-BAYLORZJC04/sub-BAYLORZJC04_ses-20211211_obj-vc98o_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:40:39,148 [    INFO] [152/289] sub-BAYLORZJA07/sub-BAYLORZJA07_ses-20211010_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [50 50 50 ... 50 50 50] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [47 47 47 ... 47 47 47] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [9 9 9 ... 9 9 9] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:43,518 [    INFO] [153/289] sub-BAYLORZJC04/sub-BAYLORZJC04_ses-20211210_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25 25 25 ... 25 25 25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27 27 27 ... 27 27 27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:46,448 [    INFO] [154/289] sub-BAYLORZJC04/sub-BAYLORZJC04_ses-20211212_obj-xrjjw6_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:52,254 [    INFO] [155/289] sub-BAYLORZJC04/sub-BAYLORZJC04_ses-20211211_obj-334n5r_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:40:53,000 [    INFO] [156/289] sub-BAYLORZJC04/sub-BAYLORZJC04_ses-20211212_obj-1k6h5lk_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29 29 29 ... 29 29 29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:40:53,324 [    INFO] [157/289] sub-BAYLORZJC04/sub-BAYLORZJC04_ses-20211213_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:40:54,257 [    INFO] [158/289] sub-BAYLORZJA09/sub-BAYLORZJA09_ses-20211121_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:40:55,385 [    INFO] [159/289] sub-BAYLORZJA09/sub-BAYLORZJA09_ses-20211123_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:40:57,875 [    INFO] [160/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200917_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [40 40 40 ... 40 40 40] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57 57 57 ... 57 57 57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:02,829 [    INFO] [161/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200930_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32 32 32 ... 32 32 32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:04,886 [    INFO] [162/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200928_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:11,274 [    INFO] [163/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200920_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:41:12,010 [    INFO] [164/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200921_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:41:12,213 [    INFO] [165/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200925_ecephys+ogen.nwb: 22 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [50 50 50 ... 50 50 50] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:14,127 [    INFO] [166/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200922_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:41:14,544 [    INFO] [167/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200927_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:19,469 [    INFO] [168/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200924_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25 25 25 ... 25 25 25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [38 38 38 ... 38 38 38] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [47 47 47 ... 47 47 47] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:24,120 [    INFO] [169/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20201002_ecephys+ogen.nwb: 13 issues
+2026-12-26 13:41:24,260 [    INFO] [170/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200918_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [40 40 40 ... 40 40 40] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:28,534 [    INFO] [171/289] sub-BAYLORNL24/sub-BAYLORNL24_ses-20190206_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:41:28,625 [    INFO] [172/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200919_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [46 46 46 ... 46 46 46] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:33,335 [    INFO] [173/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200926_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [33 33 33 ... 33 33 33] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:35,006 [    INFO] [174/289] sub-BAYLORNL46Z/sub-BAYLORNL46Z_ses-20200929_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:35,718 [    INFO] [175/289] sub-BAYLORNL61Z/sub-BAYLORNL61Z_ses-20210107_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:41:35,740 [    INFO] [176/289] sub-BAYLORNL24/sub-BAYLORNL24_ses-20190205_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:41:38,345 [    INFO] [177/289] sub-BAYLORNL24/sub-BAYLORNL24_ses-20190130_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [48 48 48 ... 48 48 48] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:39,949 [    INFO] [178/289] sub-BAYLORNL24/sub-BAYLORNL24_ses-20190201_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:41,354 [    INFO] [179/289] sub-BAYLORNL24/sub-BAYLORNL24_ses-20190131_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 ... 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:43,443 [    INFO] [180/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200929_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [52 52 52 ... 52 52 52] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:49,060 [    INFO] [181/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200927_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:50,345 [    INFO] [182/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200921_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:41:50,435 [    INFO] [183/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200925_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:41:51,623 [    INFO] [184/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200922_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:41:53,318 [    INFO] [185/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200924_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44 44 44 ... 44 44 44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:41:57,454 [    INFO] [186/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20201003_ecephys+ogen.nwb: 12 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [48 48 48 ... 48 48 48] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:00,177 [    INFO] [187/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200926_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [39 39 39 ... 39 39 39] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:01,199 [    INFO] [188/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200920_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:06,007 [    INFO] [189/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200915_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:07,399 [    INFO] [190/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200918_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:42:07,791 [    INFO] [191/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200928_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:09,368 [    INFO] [192/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200917_ecephys+ogen.nwb: 13 issues
+2026-12-26 13:42:11,307 [    INFO] [193/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20201002_ecephys+ogen.nwb: 14 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [50 50 50 ... 50 50 50] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18 18 18 ... 18 18 18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [39 39 39 ... 39 39 39] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:17,416 [    INFO] [194/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200923_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [14 14 14 ... 14 14 14] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:17,515 [    INFO] [195/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20201001_ecephys+ogen.nwb: 16 issues
+2026-12-26 13:42:21,702 [    INFO] [196/289] sub-BAYLORNL45Z/sub-BAYLORNL45Z_ses-20200916_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:24,558 [    INFO] [197/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201022_ecephys+ogen.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [48 48 48 ... 48 48 48] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:27,307 [    INFO] [198/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201020_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:42:27,568 [    INFO] [199/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201024_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:28,075 [    INFO] [200/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201102_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:42:28,527 [    INFO] [201/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201017_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [47 47 47 ... 47 47 47] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [57 57 57 ... 57 57 57] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 ... 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54 54
+ 54 54 54 54 54 54 54 54 54 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 ... 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26 26 26 ... 26 26 26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:37,204 [    INFO] [202/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201031_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:42:37,469 [    INFO] [203/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201025_ecephys+ogen.nwb: 13 issues
+2026-12-26 13:42:40,219 [    INFO] [204/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201026_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:42:41,746 [    INFO] [205/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201021_ecephys+ogen.nwb: 10 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [18 18 18 ... 18 18 18] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53 53 53 ... 53 53 53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:44,116 [    INFO] [206/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201028_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:45,859 [    INFO] [207/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201027_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:42:46,054 [    INFO] [208/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201029_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:42:46,893 [    INFO] [209/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201019_ecephys+ogen.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 ... 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51 51 51 ... 51 51 51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53 53 53 ... 53 53 53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44 44 44 ... 44 44 44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:52,198 [    INFO] [210/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201016_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:42:53,524 [    INFO] [211/289] sub-BAYLORNL27/sub-BAYLORNL27_ses-20190724_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:42:53,823 [    INFO] [212/289] sub-BAYLORNL54Z/sub-BAYLORNL54Z_ses-20201018_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19 19 19 ... 19 19 19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:42:56,842 [    INFO] [213/289] sub-BAYLORNL27/sub-BAYLORNL27_ses-20190723_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:42:57,368 [    INFO] [214/289] sub-BAYLORNL27/sub-BAYLORNL27_ses-20190702_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29 29 29 ... 29 29 29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44 44 44 ... 44 44 44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:00,602 [    INFO] [215/289] sub-BAYLORNL27/sub-BAYLORNL27_ses-20190710_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:43:02,041 [    INFO] [216/289] sub-BAYLORNL27/sub-BAYLORNL27_ses-20190726_ecephys+ogen.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44 44 44 ... 44 44 44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:04,575 [    INFO] [217/289] sub-BAYLORNL27/sub-BAYLORNL27_ses-20190711_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [51 51 51 ... 51 51 51] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:07,492 [    INFO] [218/289] sub-BAYLORNL27/sub-BAYLORNL27_ses-20190709_ecephys+ogen.nwb: 12 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 ... 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:08,591 [    INFO] [219/289] sub-BAYLORNL27/sub-BAYLORNL27_ses-20190725_ecephys+ogen.nwb: 4 issues
+2026-12-26 13:43:10,180 [    INFO] [220/289] sub-BAYLORNL27/sub-BAYLORNL27_ses-20190712_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:43:12,920 [    INFO] [221/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190617_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53 53 53 ... 53 53 53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [29 29 29 ... 29 29 29] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43 43 43 ... 43 43 43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:18,056 [    INFO] [222/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190610_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:43:18,073 [    INFO] [223/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190616_ecephys+ogen.nwb: 28 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26 26 26 ... 26 26 26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:19,537 [    INFO] [224/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190606_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:43:19,845 [    INFO] [225/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190607_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:43:24,634 [    INFO] [226/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190612_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:43:24,638 [    INFO] [227/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190611_ecephys+ogen.nwb: 27 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [49 49 49 ... 49 49 49] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [41 41 41 ... 41 41 41] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32 32 32 ... 32 32 32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+ 32 32 32 32 32 32 32 32 32 32 32 32 32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:28,242 [    INFO] [228/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190604_ecephys+ogen.nwb: 16 issues
+2026-12-26 13:43:29,845 [    INFO] [229/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190609_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [61 61 61 ... 61 61 61] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62
+ 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:34,926 [    INFO] [230/289] sub-BAYLORNL29/sub-BAYLORNL29_ses-20190605_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [48 48 48 ... 48 48 48] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:37,386 [    INFO] [231/289] sub-BAYLORZJC02/sub-BAYLORZJC02_ses-20211202_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:43:38,486 [    INFO] [232/289] sub-BAYLORZJC02/sub-BAYLORZJC02_ses-20211123_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [50 50 50 ... 50 50 50] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:41,792 [    INFO] [233/289] sub-BAYLORZJC02/sub-BAYLORZJC02_ses-20211203_ecephys+ogen.nwb: 14 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [19 19 19 ... 19 19 19] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:44,258 [    INFO] [234/289] sub-BAYLORZJC02/sub-BAYLORZJC02_ses-20211124_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:48,987 [    INFO] [235/289] sub-BAYLORNL57Z/sub-BAYLORNL57Z_ses-20210111_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:43:50,713 [    INFO] [236/289] sub-BAYLORNL57Z/sub-BAYLORNL57Z_ses-20210108_ecephys+ogen.nwb: 21 issues
+2026-12-26 13:43:51,191 [    INFO] [237/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200831_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44 44 44 ... 44 44 44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:43:57,083 [    INFO] [238/289] sub-BAYLORNL57Z/sub-BAYLORNL57Z_ses-20210107_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:43:59,007 [    INFO] [239/289] sub-BAYLORNL60Z/sub-BAYLORNL60Z_ses-20210117_ecephys+ogen.nwb: 19 issues
+2026-12-26 13:44:02,870 [    INFO] [240/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200909_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:44:03,076 [    INFO] [241/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200911_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:44:03,914 [    INFO] [242/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200902_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:44:05,945 [    INFO] [243/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200915_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:45:09,792 [    INFO] [244/289] sub-BAYLORNL57Z/sub-BAYLORNL57Z_ses-20210102_ecephys+ogen.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25 25 25 ... 25 25 25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [52 52 52 ... 52 52 52] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-26 13:45:24,459 [    INFO] [245/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200916_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:45:25,623 [    INFO] [246/289] sub-BAYLORNL25/sub-BAYLORNL25_ses-20190206_ecephys+ogen.nwb: 16 issues
+2026-12-26 13:45:26,032 [    INFO] [247/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200904_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:45:26,304 [    INFO] [248/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200910_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:45:27,363 [    INFO] [249/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200903_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:45:30,418 [    INFO] [250/289] sub-BAYLORNL25/sub-BAYLORNL25_ses-20190201_ecephys+ogen.nwb: 14 issues
+2026-12-26 13:45:30,856 [    INFO] [251/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200913_ecephys+ogen.nwb: 17 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43 43 43 ... 43 43 43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:45:31,537 [    INFO] [252/289] sub-BAYLORNL49Z/sub-BAYLORNL49Z_ses-20200912_ecephys+ogen.nwb: 16 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [44 44 44 ... 44 44 44] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [38 38 38 ... 38 38 38] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53 53 53 ... 53 53 53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [47 47 47 ... 47 47 47] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43 43 43 ... 43 43 43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [45 45 45 ... 45 45 45] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [33 33 33 ... 33 33 33] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:45:40,281 [    INFO] [253/289] sub-BAYLORNL25/sub-BAYLORNL25_ses-20190203_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:45:41,826 [    INFO] [254/289] sub-BAYLORNL25/sub-BAYLORNL25_ses-20190205_ecephys+ogen.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [20 20 20 ... 20 20 20] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:45:45,821 [    INFO] [255/289] sub-BAYLORNL25/sub-BAYLORNL25_ses-20190202_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:45:46,576 [    INFO] [256/289] sub-BAYLORNL25/sub-BAYLORNL25_ses-20190204_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:45:47,236 [    INFO] [257/289] sub-BAYLORNL25/sub-BAYLORNL25_ses-20190131_ecephys+ogen.nwb: 17 issues
+2026-12-26 13:45:48,921 [    INFO] [258/289] sub-BAYLORZJA08/sub-BAYLORZJA08_ses-20211212_obj-o8t9p2_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:45:50,523 [    INFO] [259/289] sub-BAYLORZJA08/sub-BAYLORZJA08_ses-20211209_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:45:51,666 [    INFO] [260/289] sub-BAYLORNL25/sub-BAYLORNL25_ses-20190130_ecephys+ogen.nwb: 16 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:45:53,158 [    INFO] [261/289] sub-BAYLORZJA08/sub-BAYLORZJA08_ses-20211213_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64
+ 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [64 64 64 ... 64 64 64] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [62 62 62 ... 62 62 62] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [25 25 25 ... 25 25 25] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:45:57,650 [    INFO] [262/289] sub-BAYLORZJA08/sub-BAYLORZJA08_ses-20211212_obj-1ixq71o_ecephys+ogen.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [26 26 26 ... 26 26 26] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:00,540 [    INFO] [263/289] sub-BAYLORZJA08/sub-BAYLORZJA08_ses-20211210_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:46:00,568 [    INFO] [264/289] sub-BAYLORZJA08/sub-BAYLORZJA08_ses-20211211_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [24 24 24 ... 24 24 24] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27 27 27 ... 27 27 27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53 53 53 ... 53 53 53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:07,168 [    INFO] [265/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210128_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:46:08,852 [    INFO] [266/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210108_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:46:08,920 [    INFO] [267/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210127_ecephys+ogen.nwb: 13 issues
+2026-12-26 13:46:12,265 [    INFO] [268/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210121_ecephys+ogen.nwb: 5 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27 27 27 ... 27 27 27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27 27
+ 27 27 27 27 27 27 27 27 27 27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:13,837 [    INFO] [269/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210116_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [43 43 43 ... 43 43 43] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:19,603 [    INFO] [270/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210115_ecephys+ogen.nwb: 8 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [56 56 56 ... 56 56 56] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53 53 53 ... 53 53 53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:20,960 [    INFO] [271/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210112_ecephys+ogen.nwb: 16 issues
+2026-12-26 13:46:27,484 [    INFO] [272/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210107_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [53 53 53 ... 53 53 53] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:27,908 [    INFO] [273/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210129_ecephys+ogen.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [58 58 58 ... 58 58 58] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:29,670 [    INFO] [274/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210122_ecephys+ogen.nwb: 7 issues
+2026-12-26 13:46:31,986 [    INFO] [275/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210117_ecephys+ogen.nwb: 11 issues
+2026-12-26 13:46:34,010 [    INFO] [276/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210119_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:46:34,074 [    INFO] [277/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210125_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [54 54 54 ... 54 54 54] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [60 60 60 ... 60 60 60] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [42 42 42 ... 42 42 42] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [59 59 59 ... 59 59 59] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:41,482 [    INFO] [278/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210126_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [52 52 52 ... 52 52 52] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [55 55 55 ... 55 55 55] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:43,184 [    INFO] [279/289] sub-BAYLORNL59Z/sub-BAYLORNL59Z_ses-20210109_ecephys+ogen.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [63 63 63 ... 63 63 63] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27 27 27 ... 27 27 27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:48,945 [    INFO] [280/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201214_ecephys+ogen.nwb: 8 issues
+2026-12-26 13:46:52,717 [    INFO] [281/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201125_ecephys+ogen.nwb: 9 issues
+2026-12-26 13:46:53,194 [    INFO] [282/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201129_ecephys+ogen.nwb: 6 issues
+2026-12-26 13:46:54,275 [    INFO] [283/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201202_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:46:55,634 [    INFO] [284/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201126_ecephys+ogen.nwb: 11 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [27 27 27 ... 27 27 27] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:46:58,049 [    INFO] [285/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201203_ecephys+ogen.nwb: 12 issues
+2026-12-26 13:46:58,801 [    INFO] [286/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201216_ecephys+ogen.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/container.py:620: UserWarning: DynamicTableRegion values [32 32 32 ... 32 32 32] are out of bounds for <class 'pynwb.ecephys.ElectrodesTable'> 'electrodes'.
+  warn(error_msg)
+2026-12-26 13:47:00,808 [    INFO] [287/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201128_ecephys+ogen.nwb: 5 issues
+2026-12-26 13:47:11,723 [    INFO] [288/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201130_ecephys+ogen.nwb: 10 issues
+2026-12-26 13:47:11,992 [    INFO] [289/289] sub-BAYLORNL56Z/sub-BAYLORNL56Z_ses-20201215_ecephys+ogen.nwb: 19 issues
+2026-12-26 13:47:13,607 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 3175
+By severity:
+  ERROR: 2267
+  WARNING: 619
+  INFO: 289
+By validator:
+  pynwb: 1966
+  nwbinspector: 920
+  dandi: 289
+By standard:
+  NWB: 1966
+  N/A: 920
+  DANDI-LAYOUT: 289
+2026-12-26 13:47:13,612 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.35.02Z-4208.log
+2026-12-26 13:47:14,523 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.47.14Z-67975.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
